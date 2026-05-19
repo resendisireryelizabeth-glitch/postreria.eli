@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Nosotros - Dulce Legado</title>
+    <style>
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            line-height: 1.6; 
+            color: #4e342e; 
+            background-color: #fffafb; 
+            margin: 0;
+        }
+        nav { padding: 20px; background: #fff; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
+        nav a { color: #a1887f; text-decoration: none; font-weight: bold; }
+        
+        .nosotros-section { 
+            display: flex; 
+            align-items: center; 
+            padding: 50px; 
+            flex-wrap: wrap; 
+            max-width: 1200px; 
+            margin: 0 auto;
+        }
+        .nosotros-content { flex: 1; min-width: 300px; padding: 20px; }
+        .nosotros-image { 
+            flex: 1; 
+            min-width: 300px; 
+            display: grid; 
+            grid-template-columns: 1fr 1fr; 
+            gap: 15px; 
+            padding: 20px;
+        }
+        .nosotros-image img { 
+            width: 100%; 
+            height: 200px; 
+            object-fit: cover; 
+            border-radius: 15px; 
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1); 
+            transition: transform 0.3s;
+        }
+        .nosotros-image img:hover { transform: scale(1.05); }
+        
+        h2 { color: #5d4037; font-size: 2.5rem; margin-top: 0; }
+        .highlight { color: #d4a5a5; font-weight: bold; }
+        
+        ul { list-style: none; padding: 0; }
+        ul li { margin-bottom: 10px; padding-left: 20px; position: relative; }
+        ul li::before { content: "🍰"; position: absolute; left: 0; }
+        strong { color: #8d6e63; }
+    </style>
+</head>
+<body>
+
+    <nav><a href="index.html">← Regresar al Inicio</a></nav>
+
+    <section class="nosotros-section">
+        <div class="nosotros-content">
+            <h2>Nuestra Pasión por el Horneado</h2>
+            <p>Desde 2009, hemos compartido el amor por la repostería artesanal directamente con tu familia. En <span class="highlight">Dulce Legado</span>, creemos que cada pastel cuenta una historia. Por eso, seleccionamos cuidadosamente ingredientes naturales, desde la mantequilla más pura hasta frutas de temporada, para asegurar que cada bocado sea una experiencia inolvidable. No solo horneamos pasteles; creamos dulces recuerdos para tus momentos más especiales.</p>
+
+            <ul>
+                <li><strong>Misión:</strong> Endulzar los corazones de nuestros clientes con repostería de la más alta calidad.</li>
+                <li><strong>Visión:</strong> Ser la pastelería artesanal preferida por su sabor casero y diseños innovadores.</li>
+                <li><strong>Valores:</strong> Dedicación, ingredientes naturales y calidez en el servicio.</li>
+            </ul>
+        </div>
+
+        <div class="nosotros-image">
+            <!-- Recuerda cambiar estas imágenes por fotos de tu pastelería -->
+            <img src="pasteleros1.jpg" alt="Chef decorando un pastel">
+            <img src="pasteleros2.jpg" alt="Horneando pan dulce fresco">
+            <img src="pasteleros3.jpg" alt="Detalle de galletas artesanales">
+            <img src="pasteleros4.jpg" alt="Nuestro equipo de repostería">
+        </div>
+    </section>
+
+</body>
+</html>

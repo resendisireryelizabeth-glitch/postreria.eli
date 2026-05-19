@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Contactos - Dulce Legado</title>
+    <style>
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            line-height: 1.6; 
+            color: #4e342e; 
+            background-color: #fffafb; 
+            margin: 0; 
+            padding: 0;
+        }
+        nav { padding: 20px; background: white; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
+        nav a { color: #a1887f; text-decoration: none; font-weight: bold; }
+
+        .container { 
+            max-width: 1000px; 
+            margin: 40px auto; 
+            display: flex; 
+            flex-wrap: wrap; 
+            gap: 20px; 
+            padding: 20px;
+        }
+
+        .info-card, .form-card { 
+            flex: 1; 
+            min-width: 300px; 
+            background: white; 
+            padding: 30px; 
+            border-radius: 15px; 
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05); 
+        }
+
+        h1 { text-align: center; color: #5d4037; margin-top: 40px; }
+        h3 { color: #d4a5a5; border-bottom: 2px solid #fce4ec; padding-bottom: 10px; }
+
+        /* Estilos del Formulario */
+        input, select, textarea { 
+            width: 100%; 
+            padding: 12px; 
+            margin: 10px 0; 
+            border: 1px solid #d7ccc8; 
+            border-radius: 8px; 
+            box-sizing: border-box; /* Asegura que el padding no desborde */
+        }
+
+        button { 
+            background-color: #d4a5a5; 
+            color: white; 
+            border: none; 
+            padding: 15px; 
+            width: 100%; 
+            border-radius: 8px; 
+            font-weight: bold; 
+            cursor: pointer; 
+            transition: background 0.3s;
+        }
+        button:hover { background-color: #a1887f; }
+
+        .whatsapp-link {
+            display: inline-block;
+            background-color: #25d366;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        /* Estilo del Mapa */
+        .mapa-container {
+            width: 100%;
+            margin-top: 30px;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+    </style>
+</head>
+<body>
+
+    <nav><a href="index.html">← Regresar al Inicio</a></nav>
+
+    <h1>Ponte en Contacto</h1>
+
+    <div class="container">
+        <!-- Tarjeta de Información -->
+        <div class="info-card">
+            <h3>📍 Dónde encontrarnos</h3>
+            <p>Av. zapata.<br>
+            inf el hujal, Zihuatanejo, Guerrero.</p>
+
+ <!-- Sección del Mapa -->
+        <div class="mapa-container">
+            <h3 style="text-align: center; background: white; margin: 0; padding: 20px;">Nuestra Ubicación</h3>
+            <!-- Iframe de Google Maps configurado para Zihuatanejo -->
+            <iframe 
+                 src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3781.439818804646!2d-101.54586322543336!3d17.645511395107936!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x843476f571348d61%3A0x6334516314811a2f!2sInfonavit%20el%20Hujal%2C%2040880%20Zihuatanejo%2C%20Gro.!5e0!3m2!1ses-419!2smx!4v1715438500000!5m2!1ses-419!2smx" 
+                width="100%""
+                width="100%" 
+                height="400" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+    </div>
+
+
+            <h3>⏰ Horarios de Atención</h3>
+            <p>Martes a Domingo: 10:00 AM - 7:00 PM<br>
+            <em>(Lunes cerrado por descanso)</em></p>
+
+            <h3>📞 Reservaciones y Pedidos</h3>
+            <p>Teléfono: <strong>755 123 4567</strong></p>
+            <!-- Enlace directo a WhatsApp -->
+            <a href="https://wa.me/527551234567" class="whatsapp-link" target="_blank">
+                💬 Escríbenos por WhatsApp
+            </a>
+        </div>
+
+        <!-- Tarjeta de Formulario -->
+        <div class="form-card">
+            <h3>📩 Escríbenos</h3>
+            <form action="#">
+                <input type="text" placeholder="Tu nombre completo" required>
+                <input type="email" placeholder="Tu correo electrónico" required>
+                <select required>
+                    <option value="" disabled selected>Selecciona un motivo</option>
+                    <option>Consulta de Precios</option>
+                    <option>Pedido de Pastel Especial</option>
+                    <option>Quejas y Sugerencias</option>
+                    <option>Cotización para Eventos</option>
+                </select>
+                <textarea rows="4" placeholder="¿En qué podemos ayudarte?" required></textarea>
+                <button type="submit">Enviar Mensaje</button>
+            </form>
+        </div>
+
+       
+
+</body>
+</html>

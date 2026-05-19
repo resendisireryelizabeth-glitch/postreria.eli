@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Galería Dulce - Dulce Legado</title>
+    <style>
+        body { 
+            font-family: 'Segoe UI', sans-serif; 
+            background-color: #fffafb; 
+            color: #5d4037; 
+            margin: 0; 
+            text-align: center;
+        }
+        nav { padding: 20px; background: white; box-shadow: 0 2px 10px rgba(0,0,0,0.05); }
+        nav a { color: #a1887f; text-decoration: none; font-weight: bold; }
+
+        .header-galeria { padding: 40px 20px; }
+        .header-galeria h1 { font-size: 3rem; margin: 0; color: #d4a5a5; }
+        .header-galeria p { font-style: italic; color: #8d6e63; }
+
+        /* Contenedor de la Galería */
+        .galeria-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            padding: 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .galeria-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            background-color: white;
+            transition: transform 0.3s ease;
+        }
+
+        .galeria-item:hover {
+            transform: translateY(-10px);
+        }
+
+        .galeria-item img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            display: block;
+        }
+
+        /* Pie de foto elegante */
+        .foto-info {
+            padding: 15px;
+            background: white;
+        }
+
+        .foto-info h3 {
+            margin: 0;
+            font-size: 1.2rem;
+            color: #5d4037;
+        }
+
+        .tag {
+            display: inline-block;
+            background: #fce4ec;
+            color: #d81b60;
+            padding: 2px 10px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            margin-top: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav><a href="index.html">← Regresar al Inicio</a></nav>
+
+    <header class="header-galeria">
+        <h1>Nuestra Galería</h1>
+        <p>Un vistazo a las delicias que horneamos cada mañana para ti.</p>
+    </header>
+
+    <section class="galeria-container">
+        <!-- Foto 1 -->
+        <div class="galeria-item">
+            <img src="galeria1.jpg" alt="Pastel de Bodas">
+            <div class="foto-info">
+                <h3>Pasteles de Eventos</h3>
+                <span class="tag">Personalizado</span>
+            </div>
+        </div>
+
+        <!-- Foto 2 -->
+        <div class="galeria-item">
+            <img src="galeria2.jpg" alt="Cupcakes decorados">
+            <div class="foto-info">
+                <h3>Cupcakes Temáticos</h3>
+                <span class="tag">Repostería</span>
+            </div>
+        </div>
+
+        <!-- Foto 3 -->
+        <div class="galeria-item">
+            <img src="galeria3.jpg" alt="Pan recién horneado">
+            <div class="foto-info">
+                <h3>Horneado del Día</h3>
+                <span class="tag">Artesanal</span>
+            </div>
+        </div>
+
+        <!-- Foto 4 -->
+        <div class="galeria-item">
+            <img src="galeria4.jpg" alt="Galletas de diseño">
+            <div class="foto-info">
+                <h3>Galletas Decoradas</h3>
+                <span class="tag">Detalles</span>
+            </div>
+        </div>
+
+        <!-- Foto 5 -->
+        <div class="galeria-item">
+            <img src="galeria5.jpg" alt="Interior de la pastelería">
+            <div class="foto-info">
+                <h3>Nuestro Rincón</h3>
+                <span class="tag">Instalaciones</span>
+            </div>
+        </div>
+
+        <!-- Foto 6 -->
+        <div class="galeria-item">
+            <img src="galeria6.jpg" alt="Postres individuales">
+            <div class="foto-info">
+                <h3>Petit Fours</h3>
+                <span class="tag">Gourmet</span>
+            </div>
+        </div>
+    </section>
+
+    <footer style="padding: 40px; color: #a1887f;">
+        <p>Todas nuestras fotos son de productos 100% reales.</p>
+    </footer>
+
+</body>
+</html>
